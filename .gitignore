@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Environment
+venv/
+.env
+
+# IDE / OS
+.DS_Store
+.claude/
+
+# Runtime output
+output/
+
+# Testing
+.pytest_cache/
+
+# Interview prep (not for McKinsey)
+docs/pair-programming-guide.md
+INTERVIEW_CHEATSHEET.md

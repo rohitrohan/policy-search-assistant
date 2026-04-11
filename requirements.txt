@@ -1,0 +1,9 @@
+boto3
+pydantic
+faiss-cpu
+pyyaml
+strands-agents
+fastapi
+uvicorn
+httpx
+pytest
