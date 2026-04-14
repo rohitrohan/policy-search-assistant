@@ -1,0 +1,1545 @@
+{
+  "metadata": {
+    "0": {
+      "chunk_id": "POL-003_chunk_0",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "Overview",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "1": {
+      "chunk_id": "POL-003_chunk_1",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-4: Procedure Code Inconsistent with Modifier",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "2": {
+      "chunk_id": "POL-003_chunk_2",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-16: Missing or Incomplete Information",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "3": {
+      "chunk_id": "POL-003_chunk_3",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-29: Time Limit for Filing Has Expired",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "4": {
+      "chunk_id": "POL-003_chunk_4",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-96: Non-Covered Charge",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "5": {
+      "chunk_id": "POL-003_chunk_5",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-97: Payment Adjusted \u2014 Benefit for This Service Has Been Previously Paid",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "6": {
+      "chunk_id": "POL-003_chunk_6",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-197: Precertification/Authorization/Notification Absent",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "7": {
+      "chunk_id": "POL-003_chunk_7",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "Appeal Deadlines by Plan Type",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "8": {
+      "chunk_id": "POL-003_chunk_8",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "When to Escalate to Claims Review",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "9": {
+      "chunk_id": "POL-003_chunk_9",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "When to Escalate to Supervisor",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "10": {
+      "chunk_id": "POL-003_chunk_10",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "Agent Checklist for Denial Calls",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "11": {
+      "chunk_id": "POL-004_chunk_0",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Overview",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ]
+    },
+    "12": {
+      "chunk_id": "POL-004_chunk_1",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Formulary Tier Structure",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ]
+    },
+    "13": {
+      "chunk_id": "POL-004_chunk_2",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Preferred Pharmacy Network",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ]
+    },
+    "14": {
+      "chunk_id": "POL-004_chunk_3",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Step Therapy Requirements",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ]
+    },
+    "15": {
+      "chunk_id": "POL-004_chunk_4",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Common Step Therapy Protocols",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ]
+    },
+    "16": {
+      "chunk_id": "POL-004_chunk_5",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Quantity Limits",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ]
+    },
+    "17": {
+      "chunk_id": "POL-004_chunk_6",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Part D Coverage Gap (Donut Hole)",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ]
+    },
+    "18": {
+      "chunk_id": "POL-004_chunk_7",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "2025 Coverage Phases",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ]
+    },
+    "19": {
+      "chunk_id": "POL-004_chunk_8",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Key Points for Agents",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ]
+    },
+    "20": {
+      "chunk_id": "POL-004_chunk_9",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Formulary Exceptions Process",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ]
+    },
+    "21": {
+      "chunk_id": "POL-001_chunk_0",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Overview",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ]
+    },
+    "22": {
+      "chunk_id": "POL-001_chunk_1",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Physical Therapy Coverage",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ]
+    },
+    "23": {
+      "chunk_id": "POL-001_chunk_2",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Mental Health Services",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ]
+    },
+    "24": {
+      "chunk_id": "POL-001_chunk_3",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Durable Medical Equipment (DME)",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ]
+    },
+    "25": {
+      "chunk_id": "POL-001_chunk_4",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Covered DME Categories",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ]
+    },
+    "26": {
+      "chunk_id": "POL-001_chunk_5",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "DME Requirements",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ]
+    },
+    "27": {
+      "chunk_id": "POL-001_chunk_6",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Preventive Care",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ]
+    },
+    "28": {
+      "chunk_id": "POL-001_chunk_7",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Prescription Drug Coverage",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ]
+    },
+    "29": {
+      "chunk_id": "POL-001_chunk_8",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Annual Out-of-Pocket Maximum",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ]
+    },
+    "30": {
+      "chunk_id": "POL-002_chunk_0",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Overview",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "31": {
+      "chunk_id": "POL-002_chunk_1",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Services Requiring Prior Authorization",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "32": {
+      "chunk_id": "POL-002_chunk_2",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Always Requires PA",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "33": {
+      "chunk_id": "POL-002_chunk_3",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "PA Required for Specific Plans",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "34": {
+      "chunk_id": "POL-002_chunk_4",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "PA NOT Required",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "35": {
+      "chunk_id": "POL-002_chunk_5",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "How to Submit",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "36": {
+      "chunk_id": "POL-002_chunk_6",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Required Documentation",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "37": {
+      "chunk_id": "POL-002_chunk_7",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Turnaround Times",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "38": {
+      "chunk_id": "POL-002_chunk_8",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Urgent Criteria",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "39": {
+      "chunk_id": "POL-002_chunk_9",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Approval and Notification",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "40": {
+      "chunk_id": "POL-002_chunk_10",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "First-Level Appeal",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "41": {
+      "chunk_id": "POL-002_chunk_11",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Second-Level Appeal (External Review)",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "42": {
+      "chunk_id": "POL-002_chunk_12",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Medicare-Specific Appeals",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "43": {
+      "chunk_id": "POL-005_chunk_0",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Overview",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "44": {
+      "chunk_id": "POL-005_chunk_1",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Medicare Advantage (HMO)",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "45": {
+      "chunk_id": "POL-005_chunk_2",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Medicare Advantage (PPO)",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "46": {
+      "chunk_id": "POL-005_chunk_3",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Key Differences",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "47": {
+      "chunk_id": "POL-005_chunk_4",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Definition of Emergency",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "48": {
+      "chunk_id": "POL-005_chunk_5",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Prudent Layperson Standard",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "49": {
+      "chunk_id": "POL-005_chunk_6",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Emergency Coverage Rules",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "50": {
+      "chunk_id": "POL-005_chunk_7",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "When a Provider Leaves the Network",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "51": {
+      "chunk_id": "POL-005_chunk_8",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "New Member Transition",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "52": {
+      "chunk_id": "POL-005_chunk_9",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "HMO Plans",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "53": {
+      "chunk_id": "POL-005_chunk_10",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "PPO Plans",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    },
+    "54": {
+      "chunk_id": "POL-005_chunk_11",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Medicaid Managed Care",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ]
+    }
+  },
+  "chunks": {
+    "0": {
+      "chunk_id": "POL-003_chunk_0",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "Overview",
+      "text": "# Claims Denial Workflow\n\nThis document covers common denial codes, agent response scripts, and appeal deadlines by plan type. Reference this when a member calls about a denied claim.",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 0,
+      "char_offset": 0
+    },
+    "1": {
+      "chunk_id": "POL-003_chunk_1",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-4: Procedure Code Inconsistent with Modifier",
+      "text": "**Meaning:** The procedure code submitted does not match the modifier used.\n**Agent script:** \"I see the claim was denied because the procedure code and modifier don't match. This is typically a billing error. I'll escalate this to our claims review team to verify the correct coding. You should receive an updated explanation of benefits within 10 business days.\"\n**Resolution:** Route to Claims Corrections queue. Provider may need to resubmit with corrected modifier.",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 1,
+      "char_offset": 183
+    },
+    "2": {
+      "chunk_id": "POL-003_chunk_2",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-16: Missing or Incomplete Information",
+      "text": "**Meaning:** Required information is missing from the claim.\n**Agent script:** \"The claim was denied because some required information was missing from the submission. I can see that [specific missing field] needs to be provided. The provider will need to resubmit the claim with the complete information.\"\n**Resolution:** Contact provider to resubmit. Common missing items: referring provider NPI, diagnosis pointer, place of service code.",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 2,
+      "char_offset": 653
+    },
+    "3": {
+      "chunk_id": "POL-003_chunk_3",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-29: Time Limit for Filing Has Expired",
+      "text": "**Meaning:** The claim was received after the filing deadline.\n**Agent script:** \"Unfortunately, this claim was denied because it was received after our filing deadline. Our policy requires claims to be submitted within [X] days of the date of service. However, if there were extenuating circumstances, the provider can submit a reconsideration request with documentation explaining the delay.\"\n**Filing deadlines by plan type:**\n- Medicare Advantage: 365 days from date of service\n- Medicaid: 90 days from date of service\n- Commercial: 180 days from date of service",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 3,
+      "char_offset": 1093
+    },
+    "4": {
+      "chunk_id": "POL-003_chunk_4",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-96: Non-Covered Charge",
+      "text": "**Meaning:** The service is not covered under the member's plan.\n**Agent script:** \"This claim was denied because the service is not covered under your current plan. Let me review your benefits to confirm. [Review benefits.] If you believe this service should be covered, you have the right to file an appeal. Would you like me to walk you through the appeal process?\"\n**Resolution:** Verify against benefits document (POL-001). If coverage exists, escalate for reprocessing.",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 4,
+      "char_offset": 1659
+    },
+    "5": {
+      "chunk_id": "POL-003_chunk_5",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-97: Payment Adjusted \u2014 Benefit for This Service Has Been Previously Paid",
+      "text": "**Meaning:** Duplicate claim or benefit already paid for this service.\n**Agent script:** \"I see this claim was adjusted because the benefit for this service was already paid on a previous claim. Let me look at your recent claims to identify the original payment. [Review claim history.] It appears the original claim [claim number] was paid on [date].\"\n**Resolution:** Review claim history. If not a true duplicate, submit for reprocessing with documentation distinguishing services.",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 5,
+      "char_offset": 2134
+    },
+    "6": {
+      "chunk_id": "POL-003_chunk_6",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "CO-197: Precertification/Authorization/Notification Absent",
+      "text": "**Meaning:** Required prior authorization was not obtained before the service.\n**Agent script:** \"This claim was denied because prior authorization was not obtained before the service was performed. Some services require advance approval \u2014 I can check if this service needed prior authorization. [Check PA requirements per POL-002.] If the provider believed this was an emergency, they can submit a retroactive authorization request.\"\n**Resolution:** Check if PA was required per POL-002. If emergency, initiate retro-auth. If PA was obtained but not linked, escalate to claims with auth number.",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 6,
+      "char_offset": 2617
+    },
+    "7": {
+      "chunk_id": "POL-003_chunk_7",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "Appeal Deadlines by Plan Type",
+      "text": "| Plan Type | First-Level Appeal | External Review | Special Notes |\n|-----------|-------------------|-----------------|---------------|\n| Medicare Advantage | 60 days | 60 days from first-level decision | Additional federal appeal rights (see POL-002) |\n| Medicaid | 90 days | 120 days | State fair hearing available |\n| Commercial | 180 days | 60 days from first-level decision | Varies by state law |",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 7,
+      "char_offset": 3212
+    },
+    "8": {
+      "chunk_id": "POL-003_chunk_8",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "When to Escalate to Claims Review",
+      "text": "- Member disputes denial and requests appeal\n- Agent identifies potential billing error\n- Duplicate denial on non-duplicate services\n- Authorization was obtained but claim still denied",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 8,
+      "char_offset": 3615
+    },
+    "9": {
+      "chunk_id": "POL-003_chunk_9",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "When to Escalate to Supervisor",
+      "text": "- Member is upset and requests supervisor\n- Denial involves emergency services\n- Member reports financial hardship\n- Denial affects ongoing treatment plan",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 9,
+      "char_offset": 3799
+    },
+    "10": {
+      "chunk_id": "POL-003_chunk_10",
+      "doc_id": "POL-003",
+      "title": "Claims Denial Workflow",
+      "section_header": "Agent Checklist for Denial Calls",
+      "text": "1. Pull up the claim using claim number or date of service\n2. Identify the denial code and reason\n3. Explain the denial reason in plain language\n4. Check if the denial is correct (verify benefits, PA status)\n5. If incorrect: initiate reprocessing\n6. If correct: explain appeal rights and offer to start appeal\n7. Document the call in CRM with denial code and resolution\n8. If appeal initiated: provide appeal reference number and timeline",
+      "category": "claims",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 10,
+      "char_offset": 3953
+    },
+    "11": {
+      "chunk_id": "POL-004_chunk_0",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Overview",
+      "text": "# Formulary and Drug Coverage\n\nThis document outlines the prescription drug formulary tier structure, step therapy requirements, quantity limits, and the Part D coverage gap (donut hole). Reference when members ask about medication costs or coverage.",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ],
+      "chunk_index": 0,
+      "char_offset": 0
+    },
+    "12": {
+      "chunk_id": "POL-004_chunk_1",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Formulary Tier Structure",
+      "text": "| Tier | Description | Copay (Preferred Pharmacy) | Copay (Standard Pharmacy) | Prior Auth Required |\n|------|-------------|---------------------------|--------------------------|-------------------|\n| 1 | Preferred Generic | $3 | $10 | No |\n| 2 | Generic | $12 | $20 | No |\n| 3 | Preferred Brand | $47 | $65 | No |\n| 4 | Non-Preferred Brand | 40% coinsurance | 40% coinsurance | Yes |\n| 5 | Specialty | 33% coinsurance ($100 max) | 33% coinsurance ($150 max) | Yes |",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ],
+      "chunk_index": 1,
+      "char_offset": 250
+    },
+    "13": {
+      "chunk_id": "POL-004_chunk_2",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Preferred Pharmacy Network",
+      "text": "Members pay lower copays at preferred pharmacies. The preferred pharmacy network includes:\n- CVS Pharmacy\n- Walmart Pharmacy\n- Costco Pharmacy\n- Mail-order through Express Scripts (90-day supply at 2x copay)",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ],
+      "chunk_index": 2,
+      "char_offset": 717
+    },
+    "14": {
+      "chunk_id": "POL-004_chunk_3",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Step Therapy Requirements",
+      "text": "Step therapy ensures members try cost-effective medications before moving to more expensive alternatives.",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ],
+      "chunk_index": 3,
+      "char_offset": 924
+    },
+    "15": {
+      "chunk_id": "POL-004_chunk_4",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Common Step Therapy Protocols",
+      "text": "| Therapeutic Class | Step 1 (Try First) | Step 2 (If Step 1 Fails) | Step 3 |\n|-------------------|-------------------|--------------------------|--------|\n| Cholesterol (statins) | Atorvastatin (generic) | Rosuvastatin (generic) | Brand-name statin |\n| Blood pressure (ACE/ARB) | Lisinopril | Losartan | Brand-name ACE/ARB |\n| Depression (SSRI) | Sertraline | Escitalopram | Brand-name SSRI/SNRI |\n| Diabetes (Type 2) | Metformin | Glipizide | GLP-1 agonist |\n| Pain (non-opioid) | Ibuprofen/Naproxen | Meloxicam | Celecoxib |\n\n**Step therapy override:** A provider can request a formulary exception if:\n- Member has tried and failed Step 1 medications\n- Member has a documented allergy or contraindication\n- Member is stable on current medication (continuity of care)",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ],
+      "chunk_index": 4,
+      "char_offset": 1029
+    },
+    "16": {
+      "chunk_id": "POL-004_chunk_5",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Quantity Limits",
+      "text": "Quantity limits prevent overutilization and ensure safe prescribing.\n\n| Medication Category | Quantity Limit | Supply |\n|-------------------|---------------|--------|\n| Opioid analgesics | 90 morphine milligram equivalents (MME)/day | 7-day initial fill |\n| Sleep aids (zolpidem) | 30 tablets | 30-day supply |\n| Migraine triptans | 9 tablets | 30-day supply |\n| Erectile dysfunction | 6 tablets | 30-day supply |\n| ADHD stimulants | 30 tablets | 30-day supply |\n\n**Quantity limit exception:** Provider submits clinical justification through the PA process (see POL-002).",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ],
+      "chunk_index": 5,
+      "char_offset": 1799
+    },
+    "17": {
+      "chunk_id": "POL-004_chunk_6",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Part D Coverage Gap (Donut Hole)",
+      "text": "The Part D coverage gap applies to Medicare Part D and Medicare Advantage plans with Part D coverage.",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ],
+      "chunk_index": 6,
+      "char_offset": 2370
+    },
+    "18": {
+      "chunk_id": "POL-004_chunk_7",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "2025 Coverage Phases",
+      "text": "| Phase | Member Pays | Plan Pays | Trigger |\n|-------|------------|-----------|---------|\n| Deductible | 100% | 0% | First $590 in drug costs |\n| Initial Coverage | Copay per tier (see above) | Remainder | After deductible, until total drug costs reach $5,030 |\n| Coverage Gap | 25% of drug costs | 75% | Total drug costs $5,030 - $8,000 |\n| Catastrophic | $0 | 100% | After $8,000 in total out-of-pocket drug costs |",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ],
+      "chunk_index": 7,
+      "char_offset": 2471
+    },
+    "19": {
+      "chunk_id": "POL-004_chunk_8",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Key Points for Agents",
+      "text": "- The **$2,000 out-of-pocket cap** (new for 2025 under Inflation Reduction Act) means no Medicare Part D member pays more than $2,000 in a year for covered drugs\n- Members can choose to pay the $2,000 cap in monthly installments through the Medicare Prescription Payment Plan\n- Manufacturer discounts in the coverage gap count toward catastrophic threshold\n- Vaccines covered under Part D are $0 copay (per Inflation Reduction Act)",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ],
+      "chunk_index": 8,
+      "char_offset": 2889
+    },
+    "20": {
+      "chunk_id": "POL-004_chunk_9",
+      "doc_id": "POL-004",
+      "title": "Formulary and Drug Coverage",
+      "section_header": "Formulary Exceptions Process",
+      "text": "If a member needs a drug not on the formulary or wants a non-preferred drug at a lower tier:\n\n1. Provider submits Coverage Determination Request\n2. Plan reviews within 72 hours (24 hours if expedited)\n3. If approved: drug covered at requested tier for authorized duration\n4. If denied: member has appeal rights (see POL-002)\n\n**Common reasons for exceptions:**\n- Tried and failed all formulary alternatives\n- Medical contraindication to formulary alternatives\n- Currently stabilized on non-formulary medication",
+      "category": "formulary",
+      "plan_types": [
+        "medicare_advantage",
+        "medicare_part_d",
+        "all"
+      ],
+      "chunk_index": 9,
+      "char_offset": 3320
+    },
+    "21": {
+      "chunk_id": "POL-001_chunk_0",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Overview",
+      "text": "# Medicare Benefits Summary\n\nThis document outlines the core benefits available under our Medicare Advantage plans. Contact center agents should reference this document when members inquire about covered services, copayments, and annual limits.",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ],
+      "chunk_index": 0,
+      "char_offset": 0
+    },
+    "22": {
+      "chunk_id": "POL-001_chunk_1",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Physical Therapy Coverage",
+      "text": "Medicare Advantage members are entitled to **30 physical therapy (PT) visits per calendar year** without a referral from their primary care physician.\n\n- **Copay:** $40 per visit at an in-network provider\n- **Out-of-network:** 60% coinsurance after deductible\n- **Prior authorization:** Required for visits beyond 20 in a calendar year\n- **Covered conditions:** Post-surgical rehabilitation, chronic pain management, musculoskeletal injuries, stroke recovery\n- **Not covered:** Maintenance-only therapy with no measurable functional improvement goals\n\nIf a member has exhausted their 30 visits and requires additional therapy, the provider must submit a prior authorization request with clinical documentation showing continued medical necessity. See POL-002 for the prior authorization process.",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ],
+      "chunk_index": 1,
+      "char_offset": 244
+    },
+    "23": {
+      "chunk_id": "POL-001_chunk_2",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Mental Health Services",
+      "text": "Mental health services are covered under Medicare Advantage with the following structure:\n\n- **Outpatient therapy (in-network):** $30 copay per session\n- **Outpatient therapy (out-of-network):** 50% coinsurance after deductible\n- **Psychiatric evaluation:** $50 copay\n- **Inpatient psychiatric care:** 190-day lifetime limit, $350/day copay for days 1-5, $0 copay days 6+\n- **Telehealth mental health:** Same copay as in-person, no geographic restrictions\n- **Crisis services:** Covered as emergency, no prior authorization required\n\nAnnual wellness visits include a depression screening (PHQ-2) at no additional cost.",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ],
+      "chunk_index": 2,
+      "char_offset": 1039
+    },
+    "24": {
+      "chunk_id": "POL-001_chunk_3",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Durable Medical Equipment (DME)",
+      "text": "Medicare Advantage covers durable medical equipment at **80% after the annual deductible** ($250 in 2025).",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ],
+      "chunk_index": 3,
+      "char_offset": 1657
+    },
+    "25": {
+      "chunk_id": "POL-001_chunk_4",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Covered DME Categories",
+      "text": "| Category | Examples | Rental vs Purchase |\n|----------|----------|-------------------|\n| Mobility | Wheelchairs, walkers, canes | Rental (13-month cap-to-purchase) |\n| Respiratory | CPAP machines, nebulizers | Rental (13-month cap-to-purchase) |\n| Diabetic | Glucose monitors, insulin pumps | Purchase |\n| Prosthetics | Limb prosthetics, breast prosthetics | Purchase |\n| Hospital beds | Semi-electric, fully-electric | Rental |",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ],
+      "chunk_index": 4,
+      "char_offset": 1763
+    },
+    "26": {
+      "chunk_id": "POL-001_chunk_5",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "DME Requirements",
+      "text": "1. Must be prescribed by a treating physician\n2. Must be supplied by an in-network DME provider\n3. Items over $500 require prior authorization\n4. Repairs and replacements covered if equipment is out of warranty and medically necessary",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ],
+      "chunk_index": 5,
+      "char_offset": 2193
+    },
+    "27": {
+      "chunk_id": "POL-001_chunk_6",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Preventive Care",
+      "text": "All preventive services are covered at **$0 copay** when performed by an in-network provider:\n\n- Annual wellness visit (AWV)\n- Flu, pneumonia, COVID-19, and shingles vaccinations\n- Colorectal cancer screening (colonoscopy every 10 years, FIT test annually)\n- Mammography screening (annually for members 40+)\n- Prostate cancer screening (PSA test annually for men 50+)\n- Bone density screening (every 2 years for women 65+)\n- Cardiovascular screening (lipid panel every 5 years)\n- Diabetes screening (fasting glucose or A1C for at-risk members)\n- Depression screening (PHQ-2 at AWV)\n- Tobacco cessation counseling (8 sessions per year)",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ],
+      "chunk_index": 6,
+      "char_offset": 2427
+    },
+    "28": {
+      "chunk_id": "POL-001_chunk_7",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Prescription Drug Coverage",
+      "text": "For prescription drug benefits, see POL-004 (Formulary and Drug Coverage). Medicare Advantage plans with Part D coverage follow the formulary tier structure outlined in that document.",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ],
+      "chunk_index": 7,
+      "char_offset": 3061
+    },
+    "29": {
+      "chunk_id": "POL-001_chunk_8",
+      "doc_id": "POL-001",
+      "title": "Medicare Benefits Summary",
+      "section_header": "Annual Out-of-Pocket Maximum",
+      "text": "The 2025 annual out-of-pocket maximum is **$8,850** for in-network services. Once a member reaches this limit, the plan pays 100% of covered services for the remainder of the calendar year.\n\n- **In-network MOOP:** $8,850\n- **Combined in/out-of-network MOOP:** $13,300\n- **Does NOT include:** Premiums, Part D costs, non-covered services",
+      "category": "benefits",
+      "plan_types": [
+        "medicare_advantage",
+        "all"
+      ],
+      "chunk_index": 8,
+      "char_offset": 3244
+    },
+    "30": {
+      "chunk_id": "POL-002_chunk_0",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Overview",
+      "text": "# Prior Authorization Policy\n\nThis document defines which services require prior authorization (PA), the submission process, turnaround times, and the appeal process. Agents should reference this when members or providers ask about PA requirements.",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 0,
+      "char_offset": 0
+    },
+    "31": {
+      "chunk_id": "POL-002_chunk_1",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Services Requiring Prior Authorization",
+      "text": "The following services require prior authorization before they can be rendered:",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 1,
+      "char_offset": 248
+    },
+    "32": {
+      "chunk_id": "POL-002_chunk_2",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Always Requires PA",
+      "text": "- Inpatient hospital admissions (non-emergency)\n- Skilled nursing facility (SNF) stays beyond 20 days\n- Home health services exceeding 60-day episodes\n- Physical therapy beyond 20 visits per calendar year\n- Outpatient surgery at ambulatory surgery centers\n- Advanced imaging: MRI, CT, PET scans\n- Durable medical equipment (DME) over $500\n- Specialty medications (Tier 4 and Tier 5 on formulary)\n- Transplant services\n- Bariatric surgery",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 2,
+      "char_offset": 327
+    },
+    "33": {
+      "chunk_id": "POL-002_chunk_3",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "PA Required for Specific Plans",
+      "text": "| Service | Medicare Advantage | Medicaid | Commercial |\n|---------|-------------------|----------|------------|\n| Genetic testing | Yes | Yes | No |\n| Applied behavior analysis (ABA) | No | Yes | Yes |\n| Cosmetic reconstruction (post-mastectomy) | No | No | Yes |\n| Residential treatment (SUD) | Yes | Yes | Yes |",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 3,
+      "char_offset": 764
+    },
+    "34": {
+      "chunk_id": "POL-002_chunk_4",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "PA NOT Required",
+      "text": "- Emergency room visits\n- Urgent care visits\n- Annual wellness visits and preventive care\n- Primary care office visits\n- Lab work ordered by treating physician\n- Generic medications (Tier 1 and Tier 2)",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 4,
+      "char_offset": 1078
+    },
+    "35": {
+      "chunk_id": "POL-002_chunk_5",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "How to Submit",
+      "text": "1. **Electronic:** Submit via the Provider Portal at providerportal.healthplan.com\n2. **Fax:** Complete PA Request Form (Form PA-100) and fax to 1-800-555-0199\n3. **Phone:** Call the PA department at 1-800-555-0188 (M-F 8am-6pm ET)",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 5,
+      "char_offset": 1279
+    },
+    "36": {
+      "chunk_id": "POL-002_chunk_6",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Required Documentation",
+      "text": "- Member ID and date of birth\n- Requesting provider NPI and contact information\n- Diagnosis codes (ICD-10)\n- Procedure codes (CPT/HCPCS)\n- Clinical notes supporting medical necessity\n- For DME: prescription from treating physician\n- For medications: prior therapy history and formulary exception request if applicable",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 6,
+      "char_offset": 1510
+    },
+    "37": {
+      "chunk_id": "POL-002_chunk_7",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Turnaround Times",
+      "text": "| Request Type | Standard | Urgent/Expedited |\n|-------------|----------|-------------------|\n| Medical services | 5 business days | 72 hours |\n| Pharmacy (Part D) | 72 hours | 24 hours |\n| Post-service (retro) | 30 calendar days | N/A |",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 7,
+      "char_offset": 1827
+    },
+    "38": {
+      "chunk_id": "POL-002_chunk_8",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Urgent Criteria",
+      "text": "A request qualifies as urgent if applying standard timeframes could:\n- Seriously jeopardize the life or health of the member\n- Jeopardize the member's ability to regain maximum function\n- Subject the member to severe pain that cannot be managed without the requested service\n\nIf a provider marks a request as urgent, the plan must process it within the expedited timeframe regardless of the service type.",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 8,
+      "char_offset": 2064
+    },
+    "39": {
+      "chunk_id": "POL-002_chunk_9",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Approval and Notification",
+      "text": "- **Approved:** Authorization number issued, valid for 90 days from approval date\n- **Denied:** Written denial notice within 2 business days with:\n  - Specific reason for denial\n  - Clinical criteria used\n  - Instructions for appeal\n  - Member and provider rights\n- **Pended:** Additional information requested, provider has 14 days to respond",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 9,
+      "char_offset": 2468
+    },
+    "40": {
+      "chunk_id": "POL-002_chunk_10",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "First-Level Appeal",
+      "text": "- **Who can file:** Member, authorized representative, or provider\n- **Deadline:** 60 days from denial notice date\n- **How:** Written appeal to Appeals Department or call 1-800-555-0177\n- **Decision timeline:** 30 days (standard), 72 hours (expedited)",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 10,
+      "char_offset": 2811
+    },
+    "41": {
+      "chunk_id": "POL-002_chunk_11",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Second-Level Appeal (External Review)",
+      "text": "- Available if first-level appeal is upheld\n- **Deadline:** 60 days from first-level decision\n- **Conducted by:** Independent Review Organization (IRO)\n- **Decision timeline:** 45 days (standard), 72 hours (expedited)",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 11,
+      "char_offset": 3062
+    },
+    "42": {
+      "chunk_id": "POL-002_chunk_12",
+      "doc_id": "POL-002",
+      "title": "Prior Authorization Policy",
+      "section_header": "Medicare-Specific Appeals",
+      "text": "Medicare Advantage members have additional appeal rights:\n1. Plan reconsideration (first level)\n2. Independent Review Entity (IRE) \u2014 Maximus Federal Services\n3. Office of Medicare Hearings and Appeals (OMHA) \u2014 for claims $180+\n4. Medicare Appeals Council\n5. Federal District Court \u2014 for claims $1,840+",
+      "category": "prior_authorization",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 12,
+      "char_offset": 3279
+    },
+    "43": {
+      "chunk_id": "POL-005_chunk_0",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Overview",
+      "text": "# Provider Network Rules\n\nThis document covers in-network vs out-of-network cost sharing, emergency coverage rules, continuity of care provisions, and referral requirements. Reference when members ask about provider choices and costs.",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 0,
+      "char_offset": 0
+    },
+    "44": {
+      "chunk_id": "POL-005_chunk_1",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Medicare Advantage (HMO)",
+      "text": "| Service | In-Network | Out-of-Network |\n|---------|-----------|----------------|\n| PCP office visit | $20 copay | Not covered (except emergency) |\n| Specialist visit | $40 copay | Not covered (except emergency) |\n| Urgent care | $50 copay | $50 copay |\n| Emergency room | $120 copay (waived if admitted) | $120 copay (waived if admitted) |\n| Inpatient hospital | $350/day (days 1-5), $0 after | $500/day (days 1-5), $0 after |\n| Outpatient surgery | $250 copay | Not covered |",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 1,
+      "char_offset": 234
+    },
+    "45": {
+      "chunk_id": "POL-005_chunk_2",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Medicare Advantage (PPO)",
+      "text": "| Service | In-Network | Out-of-Network |\n|---------|-----------|----------------|\n| PCP office visit | $20 copay | 40% coinsurance |\n| Specialist visit | $40 copay | 40% coinsurance |\n| Urgent care | $50 copay | $50 copay |\n| Emergency room | $120 copay (waived if admitted) | $120 copay (waived if admitted) |\n| Inpatient hospital | $350/day (days 1-5), $0 after | 40% coinsurance |\n| Outpatient surgery | $250 copay | 40% coinsurance |",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 2,
+      "char_offset": 712
+    },
+    "46": {
+      "chunk_id": "POL-005_chunk_3",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Key Differences",
+      "text": "- **HMO plans:** Out-of-network care is NOT covered except for emergencies, urgent care, and out-of-area dialysis\n- **PPO plans:** Out-of-network care IS covered but at higher cost sharing\n- **Both:** Emergency services are always covered at in-network rates regardless of where the member receives care",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 3,
+      "char_offset": 1150
+    },
+    "47": {
+      "chunk_id": "POL-005_chunk_4",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Definition of Emergency",
+      "text": "An emergency medical condition is one where the absence of immediate medical attention could reasonably be expected to:\n- Place the health of the individual in serious jeopardy\n- Cause serious impairment to bodily functions\n- Cause serious dysfunction of any bodily organ or part",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 4,
+      "char_offset": 1453
+    },
+    "48": {
+      "chunk_id": "POL-005_chunk_5",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Prudent Layperson Standard",
+      "text": "Coverage is based on the **prudent layperson standard**: if a reasonable person with average knowledge of health and medicine would believe the situation requires emergency treatment, it is covered as an emergency \u2014 regardless of the final diagnosis.",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 5,
+      "char_offset": 1732
+    },
+    "49": {
+      "chunk_id": "POL-005_chunk_6",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Emergency Coverage Rules",
+      "text": "1. No prior authorization required for emergency services\n2. In-network cost sharing applies regardless of provider network status\n3. Post-stabilization care: plan must authorize continued care or arrange safe transfer within network\n4. Balance billing protection: members cannot be billed beyond in-network cost sharing for emergency services (per No Surprises Act)",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 6,
+      "char_offset": 1982
+    },
+    "50": {
+      "chunk_id": "POL-005_chunk_7",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "When a Provider Leaves the Network",
+      "text": "If a member's provider leaves the network mid-treatment:\n\n1. **Transition period:** 90 days of continued in-network coverage with the departing provider\n2. **Qualifying conditions:**\n   - Active course of treatment (surgery, chemotherapy, radiation)\n   - Pregnancy (through postpartum period)\n   - Terminal illness\n   - Scheduled surgery within 90 days\n3. **Process:** Member or provider calls Member Services to request a continuity of care exception\n4. **Provider must agree** to accept the plan's in-network reimbursement rates",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 7,
+      "char_offset": 2348
+    },
+    "51": {
+      "chunk_id": "POL-005_chunk_8",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "New Member Transition",
+      "text": "New members who join mid-treatment may request continuity of care with their current out-of-network provider for up to 90 days while transitioning to an in-network provider.",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 8,
+      "char_offset": 2878
+    },
+    "52": {
+      "chunk_id": "POL-005_chunk_9",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "HMO Plans",
+      "text": "- **PCP required:** Members must select a primary care physician (PCP)\n- **Referrals:** PCP referral required for all specialist visits\n- **Self-referral allowed for:**\n  - OB/GYN (annual exam and routine care)\n  - Behavioral health (mental health and substance use)\n  - Emergency and urgent care\n  - Eye exams (routine, annual)\n- **Referral validity:** 90 days from date of referral, up to 3 visits per referral",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 9,
+      "char_offset": 3051
+    },
+    "53": {
+      "chunk_id": "POL-005_chunk_10",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "PPO Plans",
+      "text": "- **No PCP required**\n- **No referrals required** for any in-network or out-of-network provider\n- Members may self-refer to any specialist",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 10,
+      "char_offset": 3463
+    },
+    "54": {
+      "chunk_id": "POL-005_chunk_11",
+      "doc_id": "POL-005",
+      "title": "Provider Network Rules",
+      "section_header": "Medicaid Managed Care",
+      "text": "- PCP required, referral requirements vary by state\n- Behavioral health: self-referral allowed in all states\n- Dental: separate referral process through dental benefit manager",
+      "category": "network",
+      "plan_types": [
+        "medicare_advantage",
+        "medicaid",
+        "commercial",
+        "all"
+      ],
+      "chunk_index": 11,
+      "char_offset": 3601
+    }
+  }
+}
