@@ -71,7 +71,7 @@ Healthcare contact center agents currently navigate 5-7 disconnected systems to 
 ## Quick Start
 
 ```bash
-# Install dependencies
+# Requires Python 3.12+
 pip install -r requirements.txt
 
 # Build the FAISS index from policy documents
