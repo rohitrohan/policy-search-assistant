@@ -93,7 +93,8 @@ python agent.py "What is the prior auth process for physical therapy?"
 uvicorn server:app --port 8000
 # Then: curl -X POST http://localhost:8000/query -H 'Content-Type: application/json' -d '{"question": "..."}'
 
-# Note: Demo runs with mock Bedrock clients. Set AWS_REGION and credentials for live mode.
+# Note: main.py / search.py / server.py require AWS credentials with Bedrock access.
+# Tests run fully offline — no AWS credentials needed.
 
 # Or run with Docker
 docker build -t policy-search .
@@ -111,6 +112,38 @@ docker run --rm -p 8000:8000 policy-search uvicorn server:app --host 0.0.0.0 --p
 # Run tests inside the container
 docker run --rm policy-search python -m pytest tests/ -v
 ```
+
+## AWS Credentials
+
+Running the demo (`main.py`), CLI search (`search.py`), FastAPI server (`server.py`), and agent (`agent.py`) requires AWS credentials with Amazon Bedrock access. The pre-built FAISS index is included in the repo, so you only need credentials for the embedding and LLM calls at query time.
+
+### Required IAM permissions
+
+Your AWS profile needs the `AmazonBedrockFullAccess` managed policy (or equivalent) to invoke:
+- `bedrock-runtime:InvokeModel` for both the embedding model (Titan Text Embeddings v2) and the answer model (Claude Sonnet)
+
+### Setup
+
+```bash
+# Option 1: AWS CLI profile (recommended)
+export AWS_PROFILE=your-profile-name
+
+# Option 2: Environment variables
+export AWS_ACCESS_KEY_ID=...
+export AWS_SECRET_ACCESS_KEY=...
+export AWS_REGION=us-east-1  # default if not set
+```
+
+### What works without credentials
+
+| Component | AWS Required? |
+|-----------|--------------|
+| `pytest tests/ -v` | No — all tests use mock Bedrock clients |
+| `python ingest.py` | Yes — calls Bedrock Titan for embeddings |
+| `python main.py` | Yes — queries use Bedrock for embedding + LLM |
+| `python search.py "..."` | Yes — same as above |
+| `uvicorn server:app` | No at startup; Yes for `/query` endpoint |
+| `python agent.py "..."` | Yes — uses Bedrock via Strands |
 
 ## Running Tests
 
