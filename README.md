@@ -120,7 +120,7 @@ Running the demo (`main.py`), CLI search (`search.py`), FastAPI server (`server.
 ### Required IAM permissions
 
 Your AWS profile needs the `AmazonBedrockFullAccess` managed policy (or equivalent) to invoke:
-- `bedrock-runtime:InvokeModel` for both the embedding model (Titan Text Embeddings v2) and the answer model (Claude Sonnet)
+- `bedrock-runtime:InvokeModel` for both the embedding model (Titan Text Embeddings v2) and the answer model (Claude Sonnet 4)
 
 ### Setup
 
