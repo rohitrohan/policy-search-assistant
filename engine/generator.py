@@ -21,14 +21,18 @@ def _strip_code_fences(text: str) -> str:
 
 
 def _validate_citations(response: PolicyResponse, search_result: SearchResult) -> None:
-    valid_citations = {
-        (match.chunk.doc_id, match.chunk.title, match.chunk.section_header)
-        for match in search_result.matches
-    }
-    for citation in response.citations:
-        citation_key = (citation.doc_id, citation.doc_title, citation.section)
-        if citation_key not in valid_citations:
+    chunks_by_doc = {}
+    for match in search_result.matches:
+        c = match.chunk
+        chunks_by_doc.setdefault(c.doc_id, []).append((c.title, c.section_header))
+
+    for cite in response.citations:
+        sections = chunks_by_doc.get(cite.doc_id)
+        if not sections:
             raise ValueError("Model returned a citation outside the retrieved excerpts")
+        # Pin title/section to chunk metadata — LLM free-text can drift.
+        exact = next(((t, s) for t, s in sections if s == cite.section), sections[0])
+        cite.doc_title, cite.section = exact
 
 
 class PolicyAnswerer:

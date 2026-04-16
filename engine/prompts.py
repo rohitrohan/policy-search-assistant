@@ -19,11 +19,11 @@ def build_search_prompt(question, context_blocks, output_schema, plan_type=None,
     for b in context_blocks:
         excerpt_lines.append(
             (
-                "\n[%d] Document: %s\n"
+                "\n[%d] Document: %s | ID: %s\n"
                 "    Section: %s\n"
                 "    Content: %s\n"
             )
-            % (b["index"], b["title"], b["section"], b["text"])
+            % (b["index"], b["title"], b["doc_id"], b["section"], b["text"])
         )
 
     scope_lines = []

@@ -160,6 +160,25 @@ def test_raises_when_text_field_missing(make_chunk):
         gen.ask(query, _search_result(make_chunk, query.query_id))
 
 
+def test_citation_fields_pinned_to_chunk_metadata(make_chunk, fake_bedrock):
+    drifted = {
+        **MOCK_LLM_RESPONSE,
+        "citations": [
+            {
+                "doc_title": "prior authorization policy",  # wrong case
+                "section": "Services Requiring Prior Authorization",
+                "doc_id": "POL-002",
+            }
+        ],
+    }
+    gen = PolicyAnswerer(bedrock_client=fake_bedrock(drifted))
+    query = SearchQuery(question="What is the prior auth process for PT?")
+    result = gen.ask(query, _search_result(make_chunk, query.query_id))
+
+    assert result.citations[0].doc_title == "Prior Authorization Policy"
+    assert result.citations[0].section == "Services Requiring Prior Authorization"
+
+
 def test_empty_matches_returns_stub():
     gen = PolicyAnswerer(bedrock_client=MagicMock())
     query = SearchQuery(question="What is the prior auth process for PT?")
