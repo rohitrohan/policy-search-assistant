@@ -99,11 +99,11 @@ uvicorn server:app --port 8000
 # Or run with Docker
 docker build -t policy-search .
 
-# Run the demo (default CMD)
-docker run --rm policy-search
+# Run the demo (default CMD) — mount local AWS creds
+docker run --rm -v ~/.aws:/root/.aws:ro -e AWS_PROFILE=your-profile-name policy-search
 
 # Run the FastAPI server
-docker run --rm -p 8000:8000 policy-search uvicorn server:app --host 0.0.0.0 --port 8000
+docker run --rm -v ~/.aws:/root/.aws:ro -e AWS_PROFILE=your-profile-name -p 8000:8000 policy-search uvicorn server:app --host 0.0.0.0 --port 8000
 # Query the server
 # curl -X POST http://localhost:8000/query \
 #   -H 'Content-Type: application/json' \
